@@ -14,10 +14,7 @@ This project demonstrates core JavaScript logic, DOM manipulation, and responsiv
 - HTML5
 - CSS3
 - JavaScript (ES6)
-
-## 📸 Screenshots
-
-
+  
 ## ▶️ How to Run the Project
 1. Clone the repository:
    ```bash
